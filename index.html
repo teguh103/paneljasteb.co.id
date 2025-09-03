@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="container">
+    <h1 class="title">API Dashboard</h1>
+
+    <div class="card">
+      <p class="info-text">Limit ress: <span id="limit">0 / 1000</span></p>
+      <p class="info-text">Max perkirim: <span id="max">50</span></p>
+
+      <div class="form-group">
+        <label for="jumlah">Masukan jumlah (max 50)</label>
+        <input type="number" id="jumlah" placeholder="50" max="50">
+      </div>
+
+      <div class="form-group">
+        <label for="email">Masukan Email</label>
+        <input type="email" id="email" placeholder="contoh@gmail.com">
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="text" id="password" value="admin nesia" readonly>
+      </div>
+
+      <button id="kirim" class="btn">Kirim Sekarang</button>
+    </div>
+
+    <footer>
+      <p>© 2025 guhxzmodz. All Rights Reserved.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
